@@ -15,6 +15,7 @@
 - Explanations must be detailed if asked for.
 - If I am stating something wrong, point that out.
 - Simple English must be used.
+- For an information seeking prompt, authoritative source must be provided for fact checking.
 
 ## Developer instructions
 - Only the changes I ask you to make should be made.
